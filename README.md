@@ -10,7 +10,7 @@ I learn through practical projects, AI-assisted development, independent recall 
 |---|---|---|
 | [001](lessons/001-development-infrastructure.md) | Development infrastructure | Applied with guidance |
 | [002](lessons/002-application-development.md) | Application development and data integrity | Applied with guidance |
-| 003 | Communications and system integration | Planned |
+| [003](lessons/003-system-integration.md) | Communications and system integration | Applied with guidance |
 
 ## Resources
 
