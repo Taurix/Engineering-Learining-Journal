@@ -13,6 +13,8 @@ Self-assessment, not certification. Scale: Introduced → Applied with guidance 
 | GUI development | Applied with guidance | Create a simple Streamlit form |
 | Automated testing | Applied with guidance | Write and run an original pytest test |
 | Data governance | Applied with guidance | Explain approval and audit trail |
-| Systems integration | Planned | Build a local message exchange |
+| Systems integration | Applied with guidance | Synthetic in-process message exchange and read-only dashboard |
+| Message protocols and authorization | Applied with guidance | Explain envelope validation and default deny |
+| Durable audit and duplicate suppression | Applied with guidance | Implement a toy persistent reservation independently |
 
 Update levels only when supported by practical evidence.
